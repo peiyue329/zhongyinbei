@@ -1,8 +1,11 @@
-﻿- 本仓库根目录：D:\chatGPT
-- 当前默认项目目录：D:\chatGPT\中银杯
-- 只在 D:\chatGPT\中银杯 内修改文件，不要修改其他子目录
-- 如需要读总目录资料，可以读取 D:\chatGPT 根目录文件
-- 每次改完后，在 D:\chatGPT 执行：
-git add "中银杯"
- git commit -m "更新中银杯项目"
-git push
+﻿# 项目工作规则
+
+- 本仓库根目录：D:\chatGPT
+- 所有项目都放在 D:\chatGPT 下的独立子目录中，例如：D:\chatGPT\中银杯
+- 每次对话只修改用户当前指定的项目子目录，不要修改其他项目目录
+- 如需公共资料/工具，可以读取 D:\chatGPT 根目录或其他公共目录，但不要随意修改
+- 修改完成后，在 D:\chatGPT 执行：
+  git add "当前项目子目录名"
+  git commit -m "更新当前项目"
+  git push
+- 如果未明确指定项目目录，默认当前项目为：D:\chatGPT\中银杯
